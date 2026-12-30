@@ -27,4 +27,4 @@ jobs:
         with:
           name: mod-jar
           path: proj/**/build/libs/*.jar
-          if-no-files-found: error
+          if-no-files-found: erro
